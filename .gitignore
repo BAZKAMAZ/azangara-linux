@@ -1,0 +1,8 @@
+# Ignore all
+*
+
+# Yes
+!.gitignore
+!README.md
+!res/
+!res/*.png
